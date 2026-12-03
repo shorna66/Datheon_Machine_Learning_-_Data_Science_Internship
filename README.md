@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f14a579d-1a2a-4c4f-9073-7ac5901e0feb" /># Datheon Machine Learning & Data Science Internship
+# Datheon Machine Learning & Data Science Internship
 
 ## Task 1: Multi-Class Benchmark Classification (Iris)
 - Dataset: Iris (150 samples, 3 classes)
