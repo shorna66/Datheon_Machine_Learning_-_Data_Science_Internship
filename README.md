@@ -14,3 +14,21 @@
 - Metrics: MAE, RMSE, R², coefficient comparison, residual analysis
 - Tools: Python, Pandas, scikit-learn, Seaborn, Matplotlib
 
+# task 3- Predictive Customer Churn Classifier (Random Forest & XGBoost)
+
+This notebook builds and evaluates ensemble machine learning models to predict customer churn on the Telco Customer Churn dataset while addressing class imbalance and evaluating ranking performance via ROC-AUC[cite: 94, 97].
+
+## Workflow & Methodology
+- **Data Cleaning & Preprocessing:** Converts `TotalCharges` to numeric, handles missing values via imputation, encodes the `Churn` target, drops `customerID`, scales numeric features, and one-hot encodes categorical features[cite: 94, 97].
+- **Class Imbalance Handling:** Applies SMOTE inside `imbalanced-learn` pipelines (`ImbPipeline`) alongside stratified train/test splitting and stratified 5-fold cross-validation[cite: 94].
+- **Models & Evaluation:** Trains `RandomForestClassifier` and `XGBClassifier` models and evaluates performance using cross-validation and test ROC-AUC, classification reports, ROC curves, confusion matrices, and top 10 feature importance charts[cite: 94].
+
+## Deliverables Included
+- ROC-AUC curve comparing Random Forest and XGBoost against a random baseline[cite: 94]
+- Confusion matrices for both models on the test set[cite: 94]
+- Top 10 most influential features bar charts for Random Forest and XGBoost[cite: 94]
+
+## Setup & Usage
+Install required libraries:
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn xgboost imbalanced-learn
