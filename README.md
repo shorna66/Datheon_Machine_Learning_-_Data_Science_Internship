@@ -28,7 +28,7 @@ This notebook builds and evaluates ensemble machine learning models to predict c
 - Confusion matrices for both models on the test set[cite: 94]
 - Top 10 most influential features bar charts for Random Forest and XGBoost[cite: 94]
 
-# NLP Sentiment Classification on Customer Reviews (TF-IDF)
+# task 4: NLP Sentiment Classification on Customer Reviews (TF-IDF)
 
 This notebook builds an NLP text classification pipeline to classify customer review sentiment using TF-IDF features and linear/probabilistic classifiers.
 
