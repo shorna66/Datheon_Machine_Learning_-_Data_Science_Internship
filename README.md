@@ -28,7 +28,17 @@ This notebook builds and evaluates ensemble machine learning models to predict c
 - Confusion matrices for both models on the test set[cite: 94]
 - Top 10 most influential features bar charts for Random Forest and XGBoost[cite: 94]
 
+# NLP Sentiment Classification on Customer Reviews (TF-IDF)
+
+This notebook builds an NLP text classification pipeline to classify customer review sentiment using TF-IDF features and linear/probabilistic classifiers.
+
+## Workflow & Methodology
+- **Text Preprocessing:** Cleans raw review text (`review_text`), normalizes casing and punctuation, and prepares `sentiment` labels.
+- **Feature Extraction:** Converts text into numerical unigram/bigram vectors using `TfidfVectorizer`.
+- **Modeling & Evaluation:** Trains `MultinomialNB` and `LogisticRegression` models and evaluates predictions using accuracy and classification reports.
+- **Inference Helper:** Provides `predict_sentiment()` to score custom input phrases.
+
 ## Setup & Usage
 Install required libraries:
 ```bash
-pip install numpy pandas matplotlib seaborn scikit-learn xgboost imbalanced-learn
+pip install pandas numpy scikit-learn nltk
